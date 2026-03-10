@@ -73,14 +73,14 @@ export default function GameScreen() {
                     ) : (
                         <div className="flex gap-1.5">
                             <div className={`rounded-full px-2 py-0.5 text-xs font-bold transition-all duration-300 ${currentTeam === 'A'
-                                    ? 'bg-accent/15 text-accent ring-1 ring-accent/30'
-                                    : 'theme-btn-secondary theme-text-muted'
+                                ? 'bg-accent/15 text-accent ring-1 ring-accent/30'
+                                : 'theme-btn-secondary theme-text-muted'
                                 }`}>
                                 A: {teamAScore}
                             </div>
                             <div className={`rounded-full px-2 py-0.5 text-xs font-bold transition-all duration-300 ${currentTeam === 'B'
-                                    ? 'bg-accent-warm/15 text-accent-warm ring-1 ring-accent-warm/30'
-                                    : 'theme-btn-secondary theme-text-muted'
+                                ? 'bg-accent-warm/15 text-accent-warm ring-1 ring-accent-warm/30'
+                                : 'theme-btn-secondary theme-text-muted'
                                 }`}>
                                 B: {teamBScore}
                             </div>
@@ -110,15 +110,15 @@ export default function GameScreen() {
                 >
                     <div className="flex items-stretch gap-2">
                         <div className="flex-1 text-center">
-                            <div className="text-[9px] font-bold text-accent-warm/60 uppercase tracking-wider mb-1">←</div>
-                            <p className="text-[11px] font-medium theme-text-primary leading-snug">
+                            <div className="text-xs font-bold text-accent-warm/60 uppercase tracking-wider mb-1">←</div>
+                            <p className="text-base sm:text-lg font-bold theme-text-primary leading-snug">
                                 {currentCard?.left_extreme}
                             </p>
                         </div>
                         <div className="w-px theme-divider self-stretch" />
                         <div className="flex-1 text-center">
-                            <div className="text-[9px] font-bold text-accent/60 uppercase tracking-wider mb-1">→</div>
-                            <p className="text-[11px] font-medium theme-text-primary leading-snug">
+                            <div className="text-xs font-bold text-accent/60 uppercase tracking-wider mb-1">→</div>
+                            <p className="text-base sm:text-lg font-bold theme-text-primary leading-snug">
                                 {currentCard?.right_extreme}
                             </p>
                         </div>
